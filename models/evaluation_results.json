@@ -1,0 +1,37 @@
+{
+    "Logistic Regression": {
+        "accuracy": 92.92,
+        "precision": 93.58,
+        "recall": 97.22,
+        "f1_score": 95.37,
+        "cv_accuracy": 92.29
+    },
+    "Decision Tree": {
+        "accuracy": 90.83,
+        "precision": 93.89,
+        "recall": 93.89,
+        "f1_score": 93.89,
+        "cv_accuracy": 86.04
+    },
+    "Random Forest": {
+        "accuracy": 93.33,
+        "precision": 93.62,
+        "recall": 97.78,
+        "f1_score": 95.65,
+        "cv_accuracy": 90.21
+    },
+    "Gradient Boosting": {
+        "accuracy": 93.75,
+        "precision": 94.12,
+        "recall": 97.78,
+        "f1_score": 95.91,
+        "cv_accuracy": 89.9
+    },
+    "SVM": {
+        "accuracy": 92.5,
+        "precision": 94.02,
+        "recall": 96.11,
+        "f1_score": 95.05,
+        "cv_accuracy": 90.94
+    }
+}
